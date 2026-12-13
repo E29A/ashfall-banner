@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashfall Banner — Turn-Based Tactics</title>
+<style>
+  html,body{margin:0;height:100%;background:#17122a;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+  #game{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;cursor:pointer}
+  #status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" aria-label="Ashfall Banner turn-based tactics: click a hero, blue tiles move, red tiles attack, escort the giant lantern across five volcanic maps"></canvas></div>
+<p id="status" role="status" aria-live="polite">Ashfall Banner: 5 maps, 6 hero classes, 7 enemy types, 12 abilities, 6 terrain rules, boss finale. Mouse or WASD plus Enter, Tab cycles heroes, E ends turn.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

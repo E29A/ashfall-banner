@@ -1,0 +1,6 @@
+[
+  { "name": "1-campaign.jpg", "query": "?state=campaign" },
+  { "name": "2-battle.jpg", "query": "?state=battle" },
+  { "name": "3-shrine.jpg", "query": "?state=shrine" },
+  { "name": "4-boss.jpg", "query": "?state=boss" }
+]
